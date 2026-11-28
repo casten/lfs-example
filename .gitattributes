@@ -1,3 +1,4 @@
 The[[:space:]]Epic[[:space:]]of[[:space:]]Gilgamesh.pdf filter=lfs diff=lfs merge=lfs -text
 doom-standalone.html filter=lfs diff=lfs merge=lfs -text
 interesting.mp4 filter=lfs diff=lfs merge=lfs -text
+agent-test-minio.bin filter=lfs diff=lfs merge=lfs -text
